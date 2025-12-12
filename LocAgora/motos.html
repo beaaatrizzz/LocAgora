@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="mot.css">
+    <title>Motos</title>
+</head>
+<body>
+  
+    <div class="circulo"></div>
+
+    <header>
+        <img src="img/go.webp" alt="Logo" class="logogo">
+        <button class="btn-voltar" onclick="window.location.href='index.html'">← Voltar</button>
+    </header>
+
+ 
+    <div class="container">
+        <h1>Nossas <span class="destaque">Motos</span></h1>
+        <p class="subtitulo">Escolha sua moto favorita:</p>
+
+     
+        <div class="grid-produtos">
+       
+            <div class="card-produto" data-cor="#017143">
+                <div class="imagem-produto">
+                    <img src="img/DK_160_site.png" alt="DK">
+                </div>
+                <h3>DK 160</h3>
+                <div class="preco-container">
+                    <button class="btn-adicionar" data-moto="DK 160">Pedir</button>
+                </div>
+            </div>
+
+            <div class="card-produto" data-cor="#eb7495">
+                <div class="imagem-produto">
+                    <img src="img/crosser_150_site.png" alt="crosser">
+                </div>
+                <h3>Crosser 150</h3>
+                <div class="preco-container">
+                    <button class="btn-adicionar" data-moto="Crosser 150">Pedir</button>
+                </div>
+            </div>
+
+            <div class="card-produto" data-cor="#d752b1">
+                <div class="imagem-produto">
+                    <img src="img/factor_150_dx_site.png" alt="factor">
+                </div>
+                <h3>Factor 150 DX</h3>
+                <div class="preco-container">
+                    <button class="btn-adicionar" data-moto="Factor 150 DX">Pedir</button>
+                </div>
+            </div>
+
+            <div class="card-produto" data-cor="#d752b1">
+                <div class="imagem-produto">
+                    <img src="img/Shi_175_site.png" alt="shi175">
+                </div>
+                <h3>Shi 175</h3>
+                <div class="preco-container">
+                    <button class="btn-adicionar" data-moto="Shi 175">Pedir</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="moto.js"></script>
+</body>
+</html>

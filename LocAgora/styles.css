@@ -1,0 +1,220 @@
+/* Reset básico e fonte */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+html, body {
+    height: 100%;
+}
+
+/* Corpo da página */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Faz o body ocupar a altura total da tela */
+    padding: 20px 100px 0 100px; /* removi padding-bottom grande para não empurrar */
+    background-image: url("img/fundo preto.avif");
+    background-position: center;
+    background-size: cover;
+}
+
+/* Logo */
+.logo {
+    width: 80px;
+}
+
+/* Círculo decorativo */
+.circulo {
+    background-color: #017143;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    clip-path: circle(600px at right 800px);
+    z-index: -1;
+}
+
+/* Seção principal (motos) */
+.caixa-conteudo {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+
+/* Lado do texto */
+.caixa-textos {
+    width: 600px;
+}
+
+h2 {
+    color: #fff;
+    font-weight: 600;
+    font-size: 30px;
+}
+
+.texto-loc {
+    color: hsl(143, 97%, 37%);
+    font-weight: 900;
+    font-size: 70px;
+}
+
+.textoColorido {
+    color: rgba(37, 37, 224, 0.897);
+}
+
+.paragrafo {
+    font-size: 16px;
+    color: #fff;
+    margin-top: 15px;
+}
+
+/* Botões */
+button {
+    background-color: hsl(143, 97%, 37%);
+    color: #fff;
+    margin-top: 30px;
+    padding: 15px 30px;
+    border: none;
+    cursor: pointer;
+    border-radius: 40px;
+    transition: 0.5s;
+}
+
+button:hover {
+    background-color: #00b368;
+}
+
+/* Lado da imagem */
+.caixa-imagem {
+    width: 200px;
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+
+.imagem-Dk160 {
+    width: 500px;
+    margin-right: 50px;
+    margin-top: 50px;
+}
+
+/* Seção de apresentação pessoal */
+.apresentacao {
+    margin-top: 80px;
+    margin-bottom: 80px; /* aumenta o espaço abaixo da seção antes do footer */
+    width: 100%;
+}
+
+
+.apresentacao-conteudo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+/* Foto da Beatriz */
+.apresentacao-imagem img {
+    width: 400px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+/* Texto da apresentação */
+.apresentacao-texto {
+    color: #fff;
+    max-width: 600px;
+}
+
+.apresentacao-texto h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: hsl(143, 97%, 37%);
+}
+
+.apresentacao-texto p {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.apresentacao-texto ul {
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+
+.apresentacao-texto li {
+    margin-bottom: 10px;
+}
+
+/* Botão de WhatsApp */
+.apresentacao-texto button {
+    background-color: #00b368;
+    color: #fff;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.apresentacao-texto button:hover {
+    background-color: #019955;
+}
+
+main {
+    flex: 1; /* Faz as seções ocuparem espaço entre header e footer */
+    padding-bottom: 50px;
+}
+
+/* Footer */
+footer {
+    width: 100%;
+    text-align: center;
+    padding: 30px 5px;
+    background-color: rgba(0,0,0,0.8);
+    color: #fff;
+    margin-top: auto;
+  
+}
+
+footer p {
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+footer .redes-sociais a {
+    margin: 0 15px;
+    color: hsl(143, 97%, 37%);
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+footer .redes-sociais a:hover {
+    color: #00b368;
+    text-decoration: underline;
+}
+
+/* Responsividade */
+@media screen and (max-width: 900px) {
+    .caixa-conteudo, .apresentacao-conteudo {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .caixa-textos, .apresentacao-texto {
+        width: 100%;
+    }
+
+    .caixa-imagem, .imagem-Dk160, .apresentacao-imagem img {
+        width: 80%;
+        margin: 20px 0;
+    }
+}
